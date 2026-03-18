@@ -26,16 +26,45 @@ project យើងអាចធ្វើការ Authenticate from the keyloak �
 
 - User Storage SPI វាជា Java code that we will write package as a jar archive and deploy to Keycloak server  
 
-មានន័យថា Jar file នឹងធ្វើការ communicates directly with our database (JDBC)
+មានន័យថា Jar file នឹងធ្វើការ communicates directly with our database (JDBC).
 
 - គេធ្វើចឹងដើម្បីធ្វើការ Isolad ពី User from Keyloak to the Spring boot 
-
 
 Gold: 
 
 The goal of this section is to show you how to implement, how to package and how to deploy the user
-
 storage to keycloak.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
