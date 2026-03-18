@@ -40,8 +40,8 @@ public class SpringSecurityConfiguration {
 		
 		PasswordEncoder encoder = PasswordEncoderFactories.createDelegatingPasswordEncoder();
 		
-		UserDetails user = User.withUsername("sergey")
-				.password(encoder.encode("password"))
+		UserDetails user = User.withUsername("vibol")
+				.password(encoder.encode("123"))
 				.roles("USER")
 				.build();
 		

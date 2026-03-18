@@ -65,7 +65,7 @@ public class AuthorizationServerConfiguration {
     @Bean
     public ProviderSettings providerSettings() {
         return ProviderSettings.builder()
-                .issuer("http://127.0.0.1:8080")
+                .issuer("http://127.0.0.1:8000")
                 .build();
     }
     
